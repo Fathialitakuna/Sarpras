@@ -1,0 +1,59 @@
+body {
+    background: linear-gradient(to bottom, #6798A6, #FEFBF3);
+    background-repeat: no-repeat; /* Supaya background tidak diulang (kalau diulang jadinya bergaris-garis kayak yang tadi). */
+    /*Background tetap diam walau kita scroll ke bawah (efek "parallax" sederhana). */
+    background-size: cover; /* Memperbesar background supaya nutup seluruh layar, tanpa ada celah.*/
+    min-height: 500vh; /*Membuat body minimal setinggi 1 layar penuh (vh = viewport height), supaya background kelihatan penuh walau konten sedikit.*/
+}
+
+.img-laptop{
+    width: 1260px;
+}
+
+.img-headphones{
+    width: 150px;
+    margin: 10px; /* *jarak semua sisi*/
+    margin-top: 200px;
+    margin-left: 50px;
+    border-radius: 10px; /* sudut tumpul*/
+    box-shadow: 5px 5px 10px #888888; /* bayangan*/
+}
+
+.img-camera{
+    width: 150px;
+    margin: 10px; /* *jarak semua sisi*/
+    margin-top: 80px;
+    margin-left: 50px;
+    border-radius: 10px; /* sudut tumpul*/
+    box-shadow: 5px 5px 10px #888888; /* bayangan*/
+}
+
+
+.description{
+    justify-content: center;
+    margin-left: 10%;
+}
+
+.description {
+    text-align: center;
+    margin: 0 auto;
+    margin-left: 10%;
+    max-width: 250px; /* agar teks tidak terlalu melebar */
+    font-size: 14px;
+    text-align: left;
+    line-height: 1.5;
+  }
+  
+
+.button-pinjam {
+    width: 30%;
+    height: 20%;
+    padding: 15px;
+    margin-top: 5px;
+    background-color: #6999a5;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+  }

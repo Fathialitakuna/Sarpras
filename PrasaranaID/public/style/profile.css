@@ -1,0 +1,61 @@
+ body {
+   background: #f7f5ef;
+   height: 100vh;
+ }
+
+ .profile-container {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: sans-serif;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: calc(100vh - 70px);
+ }
+
+ .card {
+   width: 300px;
+   border-radius: 30px;
+   overflow: hidden;
+   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+ }
+
+ .card-header {
+   background: #6d9ea8;
+   padding: 30px 20px 20px;
+   text-align: center;
+   border-top-left-radius: 30px;
+   border-top-right-radius: 30px;
+ }
+
+ .img-profile {
+   width: 100px;
+   height: 100px;
+   border-radius: 50%;
+   background: #ccc;
+   margin: 0 auto 10px;
+ }
+
+ .card-header h3 {
+   font-weight: bold;
+ }
+
+ .card-body {
+   background: white;
+   padding: 20px;
+   border-bottom-left-radius: 30px;
+   border-bottom-right-radius: 30px;
+ }
+
+ .card-body p {
+   margin-bottom: 15px;
+   border-bottom: 1px solid #ccc;
+   padding-bottom: 10px;
+ }
+
+ .logout {
+   color: red;
+   cursor: pointer;
+   border-bottom: none;
+ }

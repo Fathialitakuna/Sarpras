@@ -1,0 +1,75 @@
+
+.table-container {
+  /* margin: 50px auto; */
+  /* width: 80%; */
+  margin: 0 4rem;
+  margin-top: 4rem;
+  border-radius: 20px;
+  /* overflow: hidden; */
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+  background: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* .table-wrapper {
+  overflow-x: auto;
+} */
+
+.table-display {
+width: 1000px;
+  /* border-collapse: collapse; */
+}
+
+.table-scroll {
+  overflow-x: auto;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+/* Header Tabel */
+.table-container thead {
+  background-color: #6ea0ad;
+  color: white;
+}
+
+.table-container thead th {
+  padding: 20px;
+  font-size: 16px;
+  font-weight: normal;
+  text-align: left;
+}
+
+/* Hanya kolom pertama diberi border top-left */
+.table-container thead th:first-child {
+  border-top-left-radius: 20px;
+}
+
+/* Hanya kolom terakhir diberi border top-right */
+.table-container thead th:last-child {
+  border-top-right-radius: 20px;
+}
+
+
+/* Isi Tabel */
+.table-container tbody td {
+  padding: 18px 20px;
+  font-size: 15px;
+  color: #222;
+  border-bottom: 1px solid #eee;
+}
+
+/* Atur jarak antar baris */
+.table-container tbody tr:not(:last-child) {
+  border-bottom: 1px solid #eee;
+}
+
+/* Efek hover (opsional) */
+.table-container tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.button-edit{
+  background-color: yellow;
+} 
+/* ini kenapa si ga bisa */
