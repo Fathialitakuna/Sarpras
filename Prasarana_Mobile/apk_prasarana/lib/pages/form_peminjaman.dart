@@ -49,10 +49,8 @@ class _FormPeminjaman extends State<FormPeminjaman> {
       firstDate: DateTime(2020),
       lastDate: DateTime(2100),
     );
-    if (date != null) {
-      controller.text = DateFormat('yyyy-MM-dd').format(date);
+    controller.text = DateFormat('yyyy-MM-dd').format(date!);
     }
-  }
 
   bool _validateDates() {
     if (borrowDateController.text.isEmpty || returnDateController.text.isEmpty) {
